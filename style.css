@@ -44,3 +44,21 @@
         font-size: inherit;
     }
 }
+
+@layer layout {
+    body {
+        display: grid;
+        place-items: center;
+        font-family: var(--ff-base);
+        font-size: var(--fs-400);
+        font-weight: var(--fw-reg);
+        background-color: var(--blue-600);
+        background: url("/images/pattern-background-mobile.svg") no-repeat;
+        background-size: contain;
+        background-position: top center;
+
+        @media(min-width: 48em) {
+            background-image: url("./images/pattern-background-desktop.svg");
+        }
+    }
+}
