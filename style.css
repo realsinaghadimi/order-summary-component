@@ -52,13 +52,20 @@
         font-family: var(--ff-base);
         font-size: var(--fs-400);
         font-weight: var(--fw-reg);
-        background-color: var(--blue-600);
-        background: url("/images/pattern-background-mobile.svg") no-repeat;
+        background: url("./images/pattern-background-mobile.svg") no-repeat;
         background-size: contain;
         background-position: top center;
+        background-color: var(--blue-100);
 
-        @media(min-width: 48em) {
+        @media (min-width: 48em) {
             background-image: url("./images/pattern-background-desktop.svg");
         }
+    }
+
+    main {
+        width: min(29rem, calc(100% - 2rem));
+        margin-inline: auto;
+        border-radius: 1rem;
+        overflow: hidden;
     }
 }
