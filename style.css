@@ -10,3 +10,37 @@
     --fw-semibold: 700;
     --fw-bold: 900;
 }
+
+@layer reset {
+    *,
+    *::before,
+    *::after {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        min-height: 100vh;
+        line-height: 1.5;
+    }
+
+    h1 {
+        line-height: 1.1;
+        text-wrap: balance;
+    }
+
+    img,
+    picture {
+        max-width: 100%;
+        display: block;
+    }
+
+    input,
+    button,
+    textarea,
+    select {
+        font-family: inherit;
+        font-size: inherit;
+    }
+}
