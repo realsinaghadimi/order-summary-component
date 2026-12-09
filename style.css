@@ -88,4 +88,8 @@
     .card__cta {
         --flow-space: 1.5rem;
     }
+
+    p{
+        color: var(--gray-600);
+    }
 }
