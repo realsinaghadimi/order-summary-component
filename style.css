@@ -5,6 +5,7 @@
     --blue-700: hsl(245, 75%, 52%);
     --blue-950: hsl(223, 47%, 23%);
     --gray-600: hsl(224, 23%, 55%);
+    --blue-500: hsl(245, 81%, 68%);
     --fs-400: 1rem;
     --ff-base: "Red Hat Display", sans-serif;
     --fw-reg: 500;
@@ -126,6 +127,43 @@
 
         &:hover {
             text-decoration: none;
+        }
+    }
+
+    .card__btns {
+        display: grid;
+        gap: 1.25rem;
+    }
+
+    .card__cta,
+    .card__cancel {
+        border: none;
+        cursor: pointer;
+        font-weight: var(--fw-semibold);
+    }
+
+    .card__cta {
+        padding-block: 0.8125rem;
+        color: white;
+        background-color: var(--blue-700);
+        border-radius: 0.75rem;
+        box-shadow: 0 1rem 1.25rem -0.5rem hsl(245 75% 52% / 0.35);
+
+        &:hover,
+        &:focus-visible {
+            background-color: var(--blue-500);
+            box-shadow: 0 1rem 1.5rem -0.5rem hsl(245 81% 68% / 0.5);
+        }
+    }
+
+    .card__cancel {
+        padding: 0;
+        color: var(--gray-600);
+        background: none;
+
+        &:hover,
+        &:focus-visible {
+            color: var(--blue-950);
         }
     }
 }
